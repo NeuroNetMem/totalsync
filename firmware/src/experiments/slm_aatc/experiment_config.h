@@ -13,11 +13,11 @@
 #define WHEEL_ENC_PINA 2
 #define WHEEL_ENC_PINB 3
 #define WHEEL_ENC_SW 4
-#define BLICK 5
+// #define BLICK 5
 #define SCANNER_FRAME_CLOCK 6
 #define SPEAKER 7
-// #define LED_1 8
-
+#define CAMERA_1_ON 8
+#define CAMERA_2_ON 10
 #define PIN_CAMERA_FSTROBE 12
 #define LICK 17
 #define VALVE 24

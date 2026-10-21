@@ -92,8 +92,8 @@ namespace {
     unsigned long tone_length = 2000;
     unsigned long trace_time = 1000;
     unsigned long reward_duration = 2000;
-    unsigned long iti_min = 6050; // 29000;
-    unsigned long iti_max = 6100; //45000;
+    unsigned long iti_min = 29000;
+    unsigned long iti_max = 45000;
     // Experimental logic: a stimulus was selected this trial and should be fired
     // as soon as it is ready.
     bool slm_fire_due = false;
