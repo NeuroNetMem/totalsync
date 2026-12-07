@@ -32,8 +32,8 @@ namespace {
     // Set once the selection and its settling pause are complete; cleared when
     // the next selection starts. A fire request is dropped while this is false.
     bool slm_stim_ready = false;
-    static constexpr int slm_stim_n_triggers = 3;
-    static constexpr int slm_stim_duration = 10;
+    static constexpr int slm_stim_n_triggers = 6;
+    static constexpr int slm_stim_duration = 1;
     static constexpr int slm_stim_waittime = 1000;
     bool slm_stim_active = false; // trigger currently held high
     unsigned long slm_stim_end_millis = 0; // when to release the trigger
@@ -92,8 +92,8 @@ namespace {
     unsigned long tone_length = 2000;
     unsigned long trace_time = 1000;
     unsigned long reward_duration = 2000;
-    unsigned long iti_min = 29000;
-    unsigned long iti_max = 45000;
+    unsigned long iti_min = 15000; // 29000;
+    unsigned long iti_max = 30000; // 45000;
     // Experimental logic: a stimulus was selected this trial and should be fired
     // as soon as it is ready.
     bool slm_fire_due = false;
